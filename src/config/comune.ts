@@ -14,8 +14,10 @@ export const COMUNE: ComuneConfig = {
   provincia: "Brescia (BS)",
   regione: "Lombardia",
 
-  // Stemma mostrato nell'header. Sostituire il file in /public/stemma.svg
-  stemma: "/stemma.svg",
+  // Stemma mostrato nell'header. Sostituire il file in /public/stemma.svg.
+  // BASE_URL: cosi il percorso regge anche se il sito e pubblicato in una
+  // sottocartella (es. GitHub Pages).
+  stemma: `${import.meta.env.BASE_URL}stemma.svg`,
 
   // Colore istituzionale (deve avere buon contrasto sul bianco).
   // NB: la palette Tailwind e in tailwind.config.js; questo serve a usi runtime.

@@ -2,6 +2,7 @@ import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { Header } from "./components/layout/Header";
 import { BottomNav } from "./components/layout/BottomNav";
+import { DemoBanner } from "./components/layout/DemoBanner";
 import { Footer } from "./components/layout/Footer";
 import { Loading } from "./components/ui/StateViews";
 
@@ -19,6 +20,7 @@ export default function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <ScrollToTop />
+      <DemoBanner />
       <Header />
 
       {/* pb-20 su mobile lascia spazio alla barra di navigazione in basso */}

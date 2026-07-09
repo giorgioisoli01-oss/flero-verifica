@@ -53,4 +53,8 @@ export const router = createBrowserRouter([
       { path: "*", element: <NotFound /> },
     ],
   },
-]);
+], {
+  // Allinea le rotte al percorso base di Vite ("/" in locale,
+  // "/flero-verifica/" su GitHub Pages).
+  basename: import.meta.env.BASE_URL,
+});
