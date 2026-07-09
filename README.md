@@ -11,6 +11,21 @@ un uso in produzione.
 
 ---
 
+## Demo online
+
+Il sito è pubblicato su GitHub Pages:
+**https://giorgioisoli01-oss.github.io/flero-verifica/**
+
+- Ad ogni `git push` su `master` il workflow `.github/workflows/deploy.yml`
+  ricostruisce e ripubblica il sito da solo (1–2 minuti).
+- In cima a ogni pagina c'è un **banner "prototipo dimostrativo"**: chiarisce
+  che non è il sito ufficiale del Comune (correttezza verso chi riceve il link).
+- La demo è **esclusa dai motori di ricerca** (meta `noindex` + `robots.txt`).
+- Repo: https://github.com/giorgioisoli01-oss/flero-verifica (pubblico; la
+  cartella `commerciale/` con prezzi e strategia è esclusa via `.gitignore`).
+
+---
+
 ## Stack tecnico
 
 - **React + Vite + TypeScript** — interfaccia veloce e tipizzata.
