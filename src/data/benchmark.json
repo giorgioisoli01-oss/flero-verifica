@@ -1,0 +1,14 @@
+{
+  "metrica": "Spesa per abitante",
+  "anno": 2021,
+  "unita": "EUR",
+  "fonte": "Rendiconto (consuntivo) 2021, openbilanci.it (dati BDAP-MEF). Confronto tra comuni della provincia di Brescia di dimensione simile. Attenzione: spendere di piu o di meno per abitante non e di per se un bene o un male - puo indicare piu servizi e investimenti oppure costi piu alti.",
+  "comuni": [
+    { "nome": "Flero", "popolazione": 8808, "spesaPerAbitante": 1114, "isRiferimento": true },
+    { "nome": "Borgosatollo", "popolazione": 9061, "spesaPerAbitante": 851 },
+    { "nome": "Castel Mella", "popolazione": 10993, "spesaPerAbitante": 1127 },
+    { "nome": "Castenedolo", "popolazione": 11553, "spesaPerAbitante": 1152 },
+    { "nome": "Poncarale", "popolazione": 5161, "spesaPerAbitante": 790 },
+    { "nome": "San Zeno Naviglio", "popolazione": 4704, "spesaPerAbitante": 974 }
+  ]
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "municipio",
+    "nome": "Municipio - Protocollo e Sportello al cittadino",
+    "categoria": "uffici",
+    "descrizione": "Sede del Comune di Flero. Sportello al cittadino, protocollo e centralino. Molte pratiche sono disponibili anche online sullo Sportello Telematico.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [["14:30", "17:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "protocollo@comune.flero.bs.it", "sito": "https://www.comune.flero.bs.it" },
+    "note": "PEC: protocollo@pec.comune.flero.bs.it. Gli orari sportello possono variare: si consiglia di verificarli in anticipo, specie per pratiche specifiche."
+  },
+  {
+    "id": "anagrafe",
+    "nome": "Anagrafe e Stato Civile (Servizi Demografici)",
+    "categoria": "uffici",
+    "descrizione": "Carte d'identita (CIE), residenza, certificati anagrafici, stato civile, elettorale. Per la carta d'identita elettronica e consigliato l'appuntamento.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [["09:00", "11:45"]],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "demografici@comune.flero.bs.it", "sito": "https://www.comune.flero.bs.it/it/page/anagrafe-e-stato-civile" },
+    "note": "Il sabato lo sportello e attivo solo per carte d'identita e certificazioni anagrafiche. Il venerdi il ricevimento e su appuntamento. Telefono: centralino 030 2563173 (interno 2). ATTENZIONE: dal 3 agosto 2026 le carte d'identita cartacee non saranno piu valide - contattare l'ufficio per la sostituzione con la CIE."
+  },
+  {
+    "id": "ufficio-tecnico",
+    "nome": "Ufficio Tecnico (Edilizia, Urbanistica e Lavori Pubblici)",
+    "categoria": "uffici",
+    "descrizione": "Pratiche edilizie e urbanistiche, permessi di costruire, gestione del territorio e dei lavori pubblici del Comune.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [["14:30", "17:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "tecnico@comune.flero.bs.it" },
+    "note": "Comprende gli uffici Urbanistica/Edilizia Privata e Lavori Pubblici. Il venerdi e negli altri orari il ricevimento e su appuntamento."
+  },
+  {
+    "id": "ufficio-ragioneria-imu",
+    "nome": "Ufficio Ragioneria e IMU",
+    "categoria": "uffici",
+    "descrizione": "Bilancio del Comune e imposta IMU sugli immobili. Informazioni su calcolo e versamenti.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [["14:30", "17:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "ragioneria@comune.flero.bs.it" },
+    "note": "Centralino 030 2563173 (interno 5). Il venerdi il ricevimento e su appuntamento."
+  },
+  {
+    "id": "tributi-ecosportello",
+    "nome": "Ufficio Tributi - TARI ed Eco-sportello",
+    "categoria": "uffici",
+    "descrizione": "Tassa rifiuti (TARI) e sportello per la piattaforma ecologica (rilascio badge aziende, informazioni sulla raccolta).",
+    "indirizzo": { "via": "Piazza IV Novembre 2/A", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1752 },
+    "orari": {
+      "lun": [["08:30", "12:45"], ["14:30", "16:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["08:30", "12:45"], ["14:30", "16:30"]],
+      "gio": [],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "tributi@comune.flero.bs.it" },
+    "note": "Si trova al civico 2/A (parcheggio interno del Comune). Centralino 030 2563173 (interno 6). I pomeriggi di lunedi e mercoledi sono su appuntamento."
+  },
+  {
+    "id": "polizia-locale",
+    "nome": "Polizia Locale",
+    "categoria": "uffici",
+    "descrizione": "Sicurezza stradale e viabilita, sicurezza urbana, tutela del territorio e protezione civile.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [],
+      "mar": [["10:00", "12:00"]],
+      "mer": [["15:00", "17:00"]],
+      "gio": [],
+      "ven": [["10:00", "12:00"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "polizialocale@comune.flero.bs.it" },
+    "note": "Sportello al pubblico negli orari indicati (centralino interno 7). Per urgenze e reperibilita: 335 7780296."
+  },
+  {
+    "id": "segreteria",
+    "nome": "Ufficio Segreteria e Affari Generali",
+    "categoria": "uffici",
+    "descrizione": "Affari istituzionali, contratti, personale, cultura, associazioni e impianti sportivi.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [["14:30", "17:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "segreteria@comune.flero.bs.it" },
+    "note": "Centralino 030 2563173 (interno 1). Il venerdi il ricevimento e su appuntamento."
+  },
+  {
+    "id": "isola-ecologica",
+    "nome": "Centro di Raccolta (Isola Ecologica)",
+    "categoria": "ambiente",
+    "descrizione": "Piattaforma comunale per il conferimento dei rifiuti differenziati: ingombranti, verde, RAEE, olii, sfalci e potature. Gestita dal consorzio CBBO.",
+    "indirizzo": { "via": "Via Luigi Pirandello 2", "cap": "25020", "citta": "Flero", "lat": 45.4900445, "lng": 10.1659174 },
+    "orari": {
+      "lun": [["08:00", "15:00"]],
+      "mar": [["13:00", "17:00"]],
+      "mer": [["08:00", "12:00"]],
+      "gio": [["14:00", "18:00"]],
+      "ven": [["08:00", "12:00"]],
+      "sab": [["08:00", "12:00"], ["14:00", "18:00"]],
+      "dom": [["10:00", "12:00"]]
+    },
+    "contatti": { "telefono": "030 3582490", "sito": "https://www.cbbo.it/flero" },
+    "note": "Accesso con tessera sanitaria per le utenze domestiche; badge magnetico (dall'Eco-sportello) per le aziende. NON si conferiscono lana di roccia, lana di vetro, cartongesso e poliuretano espanso. Gestore: CBBO (numero verde 800 595020)."
+  },
+  {
+    "id": "piscina-centro-sportivo",
+    "nome": "Centro Sportivo Aqvasport (Piscina)",
+    "categoria": "sport",
+    "descrizione": "Centro sportivo con piscina, palestra, parete di arrampicata, campi da padel e tennis e area relax (sauna e bagno turco). Corsi di nuoto e nuoto libero.",
+    "indirizzo": { "via": "Via Aldo Moro 156", "cap": "25020", "citta": "Flero", "lat": 45.484417, "lng": 10.1714141 },
+    "orari": {
+      "lun": [["07:00", "22:00"]],
+      "mar": [["09:00", "22:00"]],
+      "mer": [["09:00", "22:00"]],
+      "gio": [["07:00", "22:00"]],
+      "ven": [["09:00", "22:00"]],
+      "sab": [["09:00", "18:00"]],
+      "dom": [["09:00", "13:00"]]
+    },
+    "contatti": { "telefono": "030 5542793", "email": "info@aqvasport.it", "sito": "https://www.aqvasport.it/piscinaflero" },
+    "note": "Gestione privata (Aqvasport). Gli orari variano tra stagione invernale ed estiva: verificare su aqvasport.it prima di andare. Cuffia obbligatoria in piscina."
+  },
+  {
+    "id": "biblioteca",
+    "nome": "Biblioteca Comunale (Villa Grasseni)",
+    "categoria": "cultura",
+    "descrizione": "Prestito libri, sala lettura e studio, area ragazzi, postazioni internet e iniziative culturali. Aderisce alla Rete Bibliotecaria Bresciana e Cremonese. Ospita lo sportello Informagiovani.",
+    "indirizzo": { "via": "Via Giuseppe Mazzini 11", "cap": "25020", "citta": "Flero", "lat": 45.4825216, "lng": 10.1769186 },
+    "orari": {
+      "lun": [["14:00", "18:00"]],
+      "mar": [],
+      "mer": [["10:00", "12:00"], ["18:00", "22:00"]],
+      "gio": [["14:00", "18:00"]],
+      "ven": [["14:00", "18:00"]],
+      "sab": [["10:00", "12:00"]],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2560101", "email": "biblioteca@comune.flero.bs.it", "sito": "https://www.comune.flero.bs.it/it/organizational_unit/biblioteca" },
+    "note": "Orari invernali: da meta giugno vige l'orario estivo (ridotto). Con la tessera della Rete Bibliotecaria si prende in prestito in tutte le biblioteche bresciane e cremonesi. WhatsApp 366 2379029. Informagiovani il mercoledi 15:00-18:00."
+  },
+  {
+    "id": "istituto-comprensivo",
+    "nome": "Istituto Comprensivo di Flero (segreteria)",
+    "categoria": "istruzione",
+    "descrizione": "Istituto Comprensivo statale che riunisce le scuole dell'infanzia, primaria e secondaria di primo grado del territorio. Iscrizioni nei periodi indicati dal Ministero.",
+    "indirizzo": { "via": "Via Aldo Moro 109", "cap": "25020", "citta": "Flero", "lat": 45.484417, "lng": 10.1714141 },
+    "contatti": { "telefono": "030 2680413", "email": "bsic8ag00p@istruzione.it", "sito": "https://icflero.edu.it" },
+    "note": "PEC: bsic8ag00p@pec.istruzione.it. Codice meccanografico BSIC8AG00P. Gli orari della segreteria non sono pubblicati online: contattare l'istituto."
+  },
+  {
+    "id": "scuola-primaria",
+    "nome": "Scuola Primaria di Flero (capoluogo)",
+    "categoria": "istruzione",
+    "descrizione": "Scuola primaria statale (6-11 anni), plesso dell'Istituto Comprensivo di Flero. Mensa e trasporto scolastico attivi.",
+    "indirizzo": { "via": "Via Aldo Moro 111", "cap": "25020", "citta": "Flero", "lat": 45.484417, "lng": 10.1714141 },
+    "contatti": { "telefono": "030 2563032", "email": "bsic8ag00p@istruzione.it", "sito": "https://icflero.edu.it" },
+    "note": "Codice meccanografico BSEE8AG01R. Fa parte dell'Istituto Comprensivo di Flero."
+  },
+  {
+    "id": "scuola-secondaria",
+    "nome": "Scuola Secondaria di I grado 'E. Rinaldini'",
+    "categoria": "istruzione",
+    "descrizione": "Scuola secondaria di primo grado (medie, 11-14 anni), plesso dell'Istituto Comprensivo di Flero.",
+    "indirizzo": { "via": "Via Aldo Moro 109", "cap": "25020", "citta": "Flero", "lat": 45.484417, "lng": 10.1714141 },
+    "contatti": { "telefono": "030 2680413", "email": "bsic8ag00p@istruzione.it", "sito": "https://icflero.edu.it" },
+    "note": "Codice meccanografico BSMM8AG01Q. Stessa sede della segreteria dell'Istituto Comprensivo."
+  },
+  {
+    "id": "scuola-infanzia-ciliegi",
+    "nome": "Scuola dell'Infanzia statale 'Dei Ciliegi'",
+    "categoria": "istruzione",
+    "descrizione": "Scuola dell'infanzia statale (3-6 anni), plesso dell'Istituto Comprensivo di Flero.",
+    "indirizzo": { "via": "Via Bulgherini 1", "cap": "25020", "citta": "Flero", "lat": 45.486581, "lng": 10.1691754 },
+    "contatti": { "telefono": "030 2680413", "email": "bsic8ag00p@istruzione.it", "sito": "https://icflero.edu.it/scuola-infanzia-dei-ciliegi-di-flero" },
+    "note": "Codice meccanografico BSAA8AG01G."
+  },
+  {
+    "id": "scuola-infanzia-nascimbeni",
+    "nome": "Scuola dell'Infanzia paritaria comunale 'G. Nascimbeni'",
+    "categoria": "istruzione",
+    "descrizione": "Scuola dell'infanzia paritaria comunale (3-6 anni), distinta dalla scuola statale 'Dei Ciliegi'.",
+    "indirizzo": { "via": "Via Paine 10", "cap": "25020", "citta": "Flero", "lat": 45.4891345, "lng": 10.1784808 },
+    "contatti": { "telefono": "030 7281021", "email": "servizisociali@comune.flero.bs.it" },
+    "note": "Scuola paritaria comunale. Iscrizioni gestite tramite il Comune di Flero."
+  },
+  {
+    "id": "asilo-nido",
+    "nome": "Asilo Nido 'Il Nido degli Aironi'",
+    "categoria": "istruzione",
+    "descrizione": "Nido per bambini da 3 mesi a 3 anni. Tempo pieno, part-time (mattino o pomeriggio) e tempo prolungato. Aperto 11 mesi (settembre-luglio).",
+    "indirizzo": { "via": "Via Paine 8", "cap": "25020", "citta": "Flero", "lat": 45.4891345, "lng": 10.1784808 },
+    "orari": {
+      "lun": [["07:30", "18:30"]],
+      "mar": [["07:30", "18:30"]],
+      "mer": [["07:30", "18:30"]],
+      "gio": [["07:30", "18:30"]],
+      "ven": [["07:30", "18:30"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "334 1124159", "email": "nidodegliaironi@elefantivolanti.it", "sito": "https://www.elefantivolanti.it/asilo-nido-nido-degli-aironi/" },
+    "note": "Gestione privata (cooperativa sociale Elefanti Volanti). Fasce disponibili: tempo pieno 7:30-16:00, part-time mattino 7:30-12:30, pomeriggio 12:00-18:30, tempo prolungato 7:30-18:30."
+  },
+  {
+    "id": "servizi-sociali",
+    "nome": "Servizio Socio-Assistenziale (Servizi Sociali)",
+    "categoria": "sociale",
+    "descrizione": "Servizi per anziani, disabili, minori e famiglie: assistenza domiciliare (SAD), pasti a domicilio, telesoccorso, trasporto sociale, contributi e politiche abitative.",
+    "indirizzo": { "via": "Piazza IV Novembre 4", "cap": "25020", "citta": "Flero", "lat": 45.4841861, "lng": 10.1753072 },
+    "orari": {
+      "lun": [["14:30", "17:30"]],
+      "mar": [["08:30", "12:45"]],
+      "mer": [["14:30", "17:30"]],
+      "gio": [["08:30", "12:45"]],
+      "ven": [["08:30", "12:45"]],
+      "sab": [],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563173", "email": "servizisociali@comune.flero.bs.it", "sito": "https://www.comune.flero.bs.it/it/organizational_unit/servizio-socio-assistenziale" },
+    "note": "Centralino 030 2563173 (interno 4). Il venerdi il ricevimento e su appuntamento. Responsabile: dott.ssa Elena Prandelli."
+  },
+  {
+    "id": "centro-diurno-anziani",
+    "nome": "Centro Diurno Anziani",
+    "categoria": "sociale",
+    "descrizione": "Luogo di socializzazione e attivita ricreative per gli anziani del paese, gestito nell'ambito dei servizi sociali comunali.",
+    "indirizzo": { "via": "Via Umberto I 103", "cap": "25020", "citta": "Flero", "lat": 45.4866875, "lng": 10.1742984 },
+    "contatti": { "telefono": "030 2563173", "email": "servizisociali@comune.flero.bs.it" },
+    "note": "Informazioni e iscrizioni presso l'ufficio comunale (martedi 10:00-12:00 e venerdi 08:00-10:00). Allo stesso indirizzo si trova anche il Centro Diurno Integrato (CDI) per anziani non autosufficienti, gestito dalla coop. La Rondine (tel. 030 6480035)."
+  },
+  {
+    "id": "farmacia-cavalli",
+    "nome": "Farmacia Cavalli",
+    "categoria": "salute",
+    "descrizione": "Farmacia privata in centro paese, in Piazza IV Novembre.",
+    "indirizzo": { "via": "Piazza IV Novembre 8", "cap": "25020", "citta": "Flero", "lat": 45.4842, "lng": 10.1755 },
+    "orari": {
+      "lun": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "mar": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "mer": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "gio": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "ven": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "sab": [["08:30", "12:30"]],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2761122", "email": "cavalli.luigi@pharmail.it" },
+    "note": "Orari indicativi, da verificare. Per le farmacie di turno in provincia: numero verde 800 231061."
+  },
+  {
+    "id": "farmacia-vignoni",
+    "nome": "Farmacia Vignoni (San Rocco)",
+    "categoria": "salute",
+    "descrizione": "Farmacia privata, nota anche come Farmacia San Rocco.",
+    "indirizzo": { "via": "Via XXV Aprile 54", "cap": "25020", "citta": "Flero", "lat": 45.4910059, "lng": 10.1817721 },
+    "orari": {
+      "lun": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "mar": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "mer": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "gio": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "ven": [["08:30", "12:30"], ["15:30", "19:30"]],
+      "sab": [["08:30", "12:30"]],
+      "dom": []
+    },
+    "contatti": { "telefono": "030 2563276", "email": "farmacia.vignoni@pharmail.it" },
+    "note": "Orari indicativi, da verificare. Per le farmacie di turno in provincia: numero verde 800 231061."
+  },
+  {
+    "id": "edicola-sottini",
+    "nome": "Edicola Sottini",
+    "categoria": "commercio",
+    "descrizione": "Edicola (giornali e riviste) che funge anche da tabaccheria e da punto di ritiro/spedizione pacchi (DPD, Fermopoint).",
+    "indirizzo": { "via": "Via XXV Aprile", "cap": "25020", "citta": "Flero", "lat": 45.4907, "lng": 10.1816 },
+    "orari": {
+      "lun": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "mar": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "mer": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "gio": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "ven": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "sab": [["06:00", "12:30"], ["15:30", "19:00"]],
+      "dom": [["06:00", "12:30"]]
+    },
+    "contatti": {},
+    "note": "Indirizzo in Via XXV Aprile (senza numero civico). Punto di ritiro pacchi DPD/Fermopoint. Coordinate approssimate."
+  },
+  {
+    "id": "tabaccheria-punto-poste",
+    "nome": "Tabaccheria N. 5 - Punto Poste",
+    "categoria": "commercio",
+    "descrizione": "Rivendita di tabacchi e ricevitoria, con servizio Punto Poste per il ritiro e la spedizione di pacchi.",
+    "indirizzo": { "via": "Via XXV Aprile 108", "cap": "25020", "citta": "Flero", "lat": 45.4909, "lng": 10.1818 },
+    "orari": {
+      "lun": [],
+      "mar": [["08:00", "18:30"]],
+      "mer": [["08:00", "13:00"]],
+      "gio": [["08:00", "18:30"]],
+      "ven": [["08:00", "13:00"]],
+      "sab": [["08:00", "18:30"]],
+      "dom": [["09:00", "12:00"]]
+    },
+    "contatti": { "telefono": "030 2563190" },
+    "note": "Servizio Punto Poste (ritiro e spedizione pacchi)."
+  },
+  {
+    "id": "tabaccheria-facchini",
+    "nome": "Tabaccheria Facchini (di Divittini Cristina)",
+    "categoria": "commercio",
+    "descrizione": "Rivendita di tabacchi, valori bollati e ricevitoria.",
+    "indirizzo": { "via": "Via Vittorio Emanuele II 31", "cap": "25020", "citta": "Flero", "lat": 45.483188, "lng": 10.1759293 },
+    "contatti": {},
+    "note": "Orari di apertura non pubblicati online: da verificare."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "fonte": "Bilancio: rendiconti (consuntivi) da openbilanci.it (dati BDAP-MEF). Popolazione: residenti al 31 dicembre, ISTAT (via tuttitalia.it). Le entrate e le spese possono oscillare molto tra un anno e l'altro per via di investimenti, mutui e partite di giro.",
+  "bilancio": [
+    { "anno": 2018, "entrate": 7682152, "spese": 6742489 },
+    { "anno": 2019, "entrate": 6769556, "spese": 8218706 },
+    { "anno": 2020, "entrate": 10052503, "spese": 7848263 },
+    { "anno": 2021, "entrate": 7996711, "spese": 9816154 }
+  ],
+  "popolazione": [
+    { "anno": 2010, "valore": 8525 },
+    { "anno": 2011, "valore": 8453 },
+    { "anno": 2012, "valore": 8633 },
+    { "anno": 2013, "valore": 8695 },
+    { "anno": 2014, "valore": 8751 },
+    { "anno": 2015, "valore": 8732 },
+    { "anno": 2016, "valore": 8810 },
+    { "anno": 2017, "valore": 8879 },
+    { "anno": 2018, "valore": 8838 },
+    { "anno": 2019, "valore": 8834 },
+    { "anno": 2020, "valore": 8871 },
+    { "anno": 2021, "valore": 8808 },
+    { "anno": 2022, "valore": 8728 },
+    { "anno": 2023, "valore": 8744 },
+    { "anno": 2024, "valore": 8734 }
+  ]
+}

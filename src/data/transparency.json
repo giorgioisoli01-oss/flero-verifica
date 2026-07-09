@@ -1,0 +1,101 @@
+{
+  "anno": 2021,
+  "valuta": "EUR",
+  "popolazione": 8734,
+  "fonte": "Totali di bilancio: Rendiconto (consuntivo) 2021, ultimo esercizio completo disponibile su openbilanci.it (dati BDAP-MEF). Popolazione: 8.734 abitanti (ISTAT, 31/12/2024). OPERE: la 'Riqualificazione del Centro Sportivo A. Pirlo' e l'unico intervento sopra soglia del Programma Triennale dei Lavori Pubblici 2026/2028 del Comune (fonte: trasparenza.comune.flero.bs.it; il programma 2025/2027 non aveva interventi da pubblicare). Le altre voci sono gli investimenti PNRR sul territorio di Flero per ambito (fonte OpenPNRR, agg. 26/02/2026), che comprendono piu soggetti attuatori. Il dettaglio per singolo tributo (IMU/TARI/IRPEF) non e separabile dai dati aperti: e aggregato nella voce 'Imposte e tasse'.",
+  "riepilogo": {
+    "spesaTotale": 9816154,
+    "entrateTotali": 7996711,
+    "entrateDaTributi": 4246226
+  },
+  "spesePerCategoria": [
+    { "categoria": "Diritti sociali e politiche sociali", "importo": 2166460 },
+    { "categoria": "Servizi istituzionali e generali", "importo": 1619779 },
+    { "categoria": "Istruzione e diritto allo studio", "importo": 1395487 },
+    { "categoria": "Ambiente e tutela del territorio", "importo": 1236051 },
+    { "categoria": "Trasporti e viabilita", "importo": 987814 },
+    { "categoria": "Altri servizi e partite di giro", "importo": 2410563 }
+  ],
+  "entratePerFonte": [
+    { "fonte": "Imposte e tasse (IMU, TARI, add. IRPEF)", "importo": 3689057 },
+    { "fonte": "Entrate extratributarie (servizi, sanzioni)", "importo": 1122012 },
+    { "fonte": "Entrate in conto capitale (oneri, contributi)", "importo": 1021045 },
+    { "fonte": "Altre entrate (partite di giro, ecc.)", "importo": 1088297 },
+    { "fonte": "Fondi perequativi dello Stato", "importo": 557169 },
+    { "fonte": "Trasferimenti correnti", "importo": 519131 }
+  ],
+  "operePubbliche": [
+    {
+      "id": "riqualificazione-centro-sportivo-pirlo",
+      "nome": "Riqualificazione del Centro Sportivo 'A. Pirlo'",
+      "descrizione": "Unico intervento sopra soglia del Programma Triennale dei Lavori Pubblici 2026/2028 del Comune di Flero: riqualificazione del centro sportivo comunale intitolato ad Andrea Pirlo. Spesa prevista: 339.660,81 EUR nel 2026 e 1.061.838,49 EUR nel 2027. CUP I62H25000090006. Priorita massima; stazione appaltante CUC Area Vasta Brescia.",
+      "costo": 1401499,
+      "stato": "progettata",
+      "anno": 2026,
+      "categoria": "Sport"
+    },
+    {
+      "id": "pnrr-comune",
+      "nome": "Progetti PNRR gestiti dal Comune di Flero",
+      "descrizione": "9 progetti finanziati dal PNRR e attuati direttamente dal Comune di Flero (fonte OpenPNRR).",
+      "costo": 409800,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Amministrazione"
+    },
+    {
+      "id": "pnrr-scuola",
+      "nome": "Investimenti PNRR per scuola e ricerca",
+      "descrizione": "Fondi PNRR destinati a scuole, universita e ricerca sul territorio di Flero (piu soggetti attuatori).",
+      "costo": 3106176,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Istruzione"
+    },
+    {
+      "id": "pnrr-inclusione",
+      "nome": "Investimenti PNRR per l'inclusione sociale",
+      "descrizione": "Fondi PNRR per progetti di inclusione e coesione sociale sul territorio di Flero.",
+      "costo": 2176500,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Sociale"
+    },
+    {
+      "id": "pnrr-impresa",
+      "nome": "Investimenti PNRR per impresa e lavoro",
+      "descrizione": "Fondi PNRR a sostegno di imprese e occupazione sul territorio di Flero.",
+      "costo": 1630031,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Sviluppo economico"
+    },
+    {
+      "id": "pnrr-salute",
+      "nome": "Investimenti PNRR per la salute",
+      "descrizione": "Fondi PNRR destinati ai servizi sanitari (es. Casa di Comunita) sul territorio di Flero.",
+      "costo": 658355,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Salute"
+    },
+    {
+      "id": "pnrr-digitale",
+      "nome": "Investimenti PNRR per la digitalizzazione",
+      "descrizione": "Fondi PNRR per la transizione digitale dei servizi sul territorio di Flero.",
+      "costo": 493400,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Digitale"
+    },
+    {
+      "id": "pnrr-ambiente",
+      "nome": "Investimenti PNRR per la transizione ecologica",
+      "descrizione": "Fondi PNRR per efficienza energetica e ambiente sul territorio di Flero.",
+      "costo": 255772,
+      "stato": "in-corso",
+      "anno": 2026,
+      "categoria": "Ambiente"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Dipendenze
+node_modules
+
+# Build
+dist
+dist-ssr
+
+# Log
+*.log
+npm-debug.log*
+
+# Cache editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Variabili d'ambiente locali
+.env
+.env.local
+
+# Materiale commerciale (prezzi/strategia: NON pubblicare nel repo)
+commerciale/
+
+# Artefatti TypeScript
+*.tsbuildinfo

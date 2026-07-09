@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Stemma del Comune">
+  <!-- Segnaposto: sostituire con lo stemma ufficiale del Comune di Flero -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1fa462"/>
+      <stop offset="1" stop-color="#0c5537"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4 56 12v20c0 15-10 24-24 28C18 56 8 47 8 32V12L32 4z" fill="url(#g)"/>
+  <path d="M32 20v24M20 32h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

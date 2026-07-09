@@ -1,0 +1,66 @@
+// ============================================================================
+// BOZZA (NON ATTIVA) - PROVIDER PER UN BACKEND FUTURO
+// ----------------------------------------------------------------------------
+// Questo file NON viene compilato (estensione .example). E il modello di come
+// sara il giorno in cui aggiungeremo un vero backend (es. Node/Express + SQLite
+// + pannello admin per inserire i dati). Rispetta la STESSA interfaccia
+// DataProvider del provider locale: quindi l'app funzionera senza toccare
+// nessun componente.
+//
+// COME ATTIVARLO (in futuro):
+//   1. Rinominare questo file in `apiProvider.ts`.
+//   2. Impostare l'URL base dell'API (variabile d'ambiente VITE_API_URL).
+//   3. In `index.ts` importare `apiProvider` e assegnarlo a `dataProvider`.
+//
+// Contratto API atteso dal backend (a titolo di esempio):
+//   GET /api/services            -> Service[]
+//   GET /api/services/:id        -> Service
+//   GET /api/events              -> CityEvent[]
+//   GET /api/events/:id          -> CityEvent
+//   GET /api/transparency        -> Transparency
+//   (in scrittura, per il pannello admin:)
+//   POST/PUT/DELETE /api/services/:id  ecc.
+// ============================================================================
+
+import type { DataProvider } from "./types";
+import type { Service, CityEvent, Transparency, HistoryData, Benchmark } from "../types";
+
+const BASE_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3000/api";
+
+async function getJson<T>(path: string): Promise<T> {
+  const res = await fetch(`${BASE_URL}${path}`);
+  if (!res.ok) {
+    throw new Error(`Errore API ${res.status} su ${path}`);
+  }
+  return (await res.json()) as T;
+}
+
+export const apiProvider: DataProvider = {
+  getServices: () => getJson<Service[]>("/services"),
+  getServiceById: (id) => getJson<Service | null>(`/services/${id}`),
+  getEvents: () => getJson<CityEvent[]>("/events"),
+  getEventById: (id) => getJson<CityEvent | null>(`/events/${id}`),
+  getTransparency: () => getJson<Transparency>("/transparency"),
+  getHistory: () => getJson<HistoryData>("/history"),
+  getBenchmark: () => getJson<Benchmark>("/benchmark"),
+};
+
+/*
+  --------------------------------------------------------------------------
+  ESEMPIO DI BACKEND FUTURO (Node/Express + SQLite) - solo indicativo:
+  --------------------------------------------------------------------------
+  // server/index.js
+  import express from "express";
+  import Database from "better-sqlite3";
+  const app = express();
+  const db = new Database("cittachiara.db");
+  app.use(express.json());
+
+  app.get("/api/services", (req, res) => {
+    res.json(db.prepare("SELECT * FROM services").all());
+  });
+  // ... altri endpoint + rotte protette per il PANNELLO ADMIN (CRUD dati)
+
+  app.listen(3000);
+  --------------------------------------------------------------------------
+*/

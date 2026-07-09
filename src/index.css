@@ -1,0 +1,52 @@
+/* Tailwind: base (reset), components, utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NB: il CSS di Leaflet (mini-mappa) e importato in src/main.tsx */
+
+/* ------------------------------------------------------------------ */
+/* Stili globali di base + accessibilita                              */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-ink font-sans antialiased;
+  }
+
+  /* Focus sempre ben visibile per chi naviga da tastiera (WCAG 2.4.7) */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-600 ring-offset-2 ring-offset-white rounded;
+  }
+
+  h1 {
+    @apply text-2xl font-bold tracking-tight sm:text-3xl;
+  }
+  h2 {
+    @apply text-xl font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  /* Link "salta al contenuto": nascosto finche non riceve il focus */
+  .skip-link {
+    @apply sr-only;
+  }
+  .skip-link:focus {
+    @apply not-sr-only fixed left-4 top-4 z-[1000] rounded-lg bg-brand-700 px-4 py-2 text-white shadow-card;
+  }
+
+  /* Contenitore centrato, largo max e con padding laterale (mobile-first) */
+  .container-app {
+    @apply mx-auto w-full max-w-3xl px-4 sm:px-6;
+  }
+}
+
+/* La mini-mappa Leaflet ha bisogno di un'altezza esplicita per rendersi */
+.leaflet-container {
+  @apply h-full w-full rounded-xl;
+  z-index: 0; /* resta sotto header/menu */
+}
